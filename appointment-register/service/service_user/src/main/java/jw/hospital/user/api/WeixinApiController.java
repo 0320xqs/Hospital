@@ -1,7 +1,7 @@
 package jw.hospital.user.api;
 
 import com.alibaba.fastjson.JSONObject;
-import com.sun.deploy.net.URLEncoder;
+import java.net.URLEncoder;
 import jw.hospital.common.helper.JwtHelper;
 import jw.hospital.common.result.Result;
 import jw.hospital.model.user.UserInfo;
